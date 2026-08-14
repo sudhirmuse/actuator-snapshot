@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-08-14T10:05:00Z",
+  "baseUrl": "http://localhost:8080/actuator",
+  "endpoints": {
+    "health": {"status": 200, "body": {"status": "DOWN", "uptime": 420}}
+  }
+}
